@@ -1,7 +1,6 @@
 # sm-reimpl tester builds
 
-Playtest builds of **sm-reimpl**, an unofficial fan reimplementation of the multiplayer of *Warhammer 40,000: Space Marine*
-(2011, PC). It is not affiliated with or endorsed by Relic Entertainment, SEGA or Games Workshop.
+Playtest builds of **SM-Reimpl**, an unofficial multiplayer mod for *Warhammer 40,000: Space Marine* (2011) on PC. It is not affiliated with or endorsed by Relic Entertainment, SEGA or Games Workshop.
 
 ## What you need
 
@@ -13,7 +12,7 @@ Playtest builds of **sm-reimpl**, an unofficial fan reimplementation of the mult
 
 Builds are on the [Releases](../../releases) page. Each release has:
 
-- `sm-reimpl-client-win64-<version>.zip`: the game client. Unzip it and run `Play.cmd`.
+- `sm-reimpl-client-win64-<version>.zip`: the mod client. Unzip it and run `Play.cmd`.
 - `sm-reimpl-server-win64-<version>.zip` and `sm-reimpl-server-linux-x64-<version>.zip`: dedicated servers.
 - `sm-reimpl-source-<version>.zip`: the complete source code of that build (GPL-3.0).
 - `SHA256SUMS.txt`: checksums of the files above.
